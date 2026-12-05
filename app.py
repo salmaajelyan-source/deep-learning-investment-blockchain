@@ -146,6 +146,10 @@ with onglets[5]:
     st.subheader("Suivi quotidien (exécution sur données récentes)")
     chemin_live = RACINE / "live" / "blockchain_live.json"
     if not chemin_live.exists():
+        chemin_live = RACINE / "blockchain_live.json"
+    if not chemin_live.exists():
+        chemin_live = RACINE / "blockchain_live.json"
+    if not chemin_live.exists():
         st.info("Aucun suivi quotidien disponible : le fichier live/blockchain_live.json est absent.")
     else:
         bl = Blockchain.load_from_file(str(chemin_live))
