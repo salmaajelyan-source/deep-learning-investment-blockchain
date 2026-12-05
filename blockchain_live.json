@@ -1,0 +1,885 @@
+[
+    {
+        "index": 0,
+        "timestamp": "2026-12-05 23:05:51.887064",
+        "data": {
+            "message": "Bloc de genèse"
+        },
+        "previous_hash": "0",
+        "hash": "30302da76cfe59efdbe1e481be9eb2eb6f9dc7eaf777604ebeb7baaa383e6362"
+    },
+    {
+        "index": 1,
+        "timestamp": "2026-12-05 23:05:51.888538",
+        "data": {
+            "date": "2026-10-01",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.000931,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 210.79,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "30302da76cfe59efdbe1e481be9eb2eb6f9dc7eaf777604ebeb7baaa383e6362",
+        "hash": "3218b64d153a684b0953a1a018dab31f28a87fb8f3666db5692bfe375c02db80"
+    },
+    {
+        "index": 2,
+        "timestamp": "2026-12-05 23:05:51.888538",
+        "data": {
+            "date": "2026-10-02",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.000711,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 208.57,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "3218b64d153a684b0953a1a018dab31f28a87fb8f3666db5692bfe375c02db80",
+        "hash": "a424ec2aeb6d55166424334ddbd764b7764567790ae667580c95246361f55e9b"
+    },
+    {
+        "index": 3,
+        "timestamp": "2026-12-05 23:05:51.888538",
+        "data": {
+            "date": "2026-10-05",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.000649,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 207.74,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "a424ec2aeb6d55166424334ddbd764b7764567790ae667580c95246361f55e9b",
+        "hash": "d1b7ec072d3bc9421cb1f0517078c5f0f2274735bc5aab8d1aa927500c214ef3"
+    },
+    {
+        "index": 4,
+        "timestamp": "2026-12-05 23:05:51.890272",
+        "data": {
+            "date": "2026-10-06",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.000281,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 210.46,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "d1b7ec072d3bc9421cb1f0517078c5f0f2274735bc5aab8d1aa927500c214ef3",
+        "hash": "ae04f8f38cdccd58e35fe63ad58cbec435286930c3025a0dedec99a279843922"
+    },
+    {
+        "index": 5,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-07",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.000604,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 210.13,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "ae04f8f38cdccd58e35fe63ad58cbec435286930c3025a0dedec99a279843922",
+        "hash": "b9a0213608de67a254b0b110055bb94cd96e8465475cb892cee0bc59c196aca4"
+    },
+    {
+        "index": 6,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-08",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.00169,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 212.4,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "b9a0213608de67a254b0b110055bb94cd96e8465475cb892cee0bc59c196aca4",
+        "hash": "bf19cc0bbfd9c67a3e5c9a1488981ed3f5873ce50c76d62791f3334b36d4bcab"
+    },
+    {
+        "index": 7,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-09",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.001575,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 214.78,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "bf19cc0bbfd9c67a3e5c9a1488981ed3f5873ce50c76d62791f3334b36d4bcab",
+        "hash": "8501be1ef7c739130ceb47733a71dc731c621a0989d4034026b6a1023f11bcc8"
+    },
+    {
+        "index": 8,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-12",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.001979,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 217.85,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "8501be1ef7c739130ceb47733a71dc731c621a0989d4034026b6a1023f11bcc8",
+        "hash": "68a2d864654df49187e6b5da6849c184cb122fcb0c5a27c7181810585e188d63"
+    },
+    {
+        "index": 9,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-13",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.002161,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 219.75,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "68a2d864654df49187e6b5da6849c184cb122fcb0c5a27c7181810585e188d63",
+        "hash": "9713fe5371dd58ada05cca7a29a158af23c202e88aad3fcd4faec132686973af"
+    },
+    {
+        "index": 10,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-14",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.001925,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 220.49,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "9713fe5371dd58ada05cca7a29a158af23c202e88aad3fcd4faec132686973af",
+        "hash": "679d3b8f8f158c6f3a82fdc8da9f52c6aba280c668d91b46dde4bd6b363b30da"
+    },
+    {
+        "index": 11,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-15",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.00226,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 225.0,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "679d3b8f8f158c6f3a82fdc8da9f52c6aba280c668d91b46dde4bd6b363b30da",
+        "hash": "e11cf9e0363f4e1b0879a049feb9641184c31f4c26735acf7322dfc6e448e9f2"
+    },
+    {
+        "index": 12,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-16",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.002516,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 224.29,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "e11cf9e0363f4e1b0879a049feb9641184c31f4c26735acf7322dfc6e448e9f2",
+        "hash": "0a752dc222d248c108f696923a3eaa07e4f725a9b8cb964f117564940e1a1d80"
+    },
+    {
+        "index": 13,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-19",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.002576,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 226.03,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "0a752dc222d248c108f696923a3eaa07e4f725a9b8cb964f117564940e1a1d80",
+        "hash": "190ae3a306240a2588653253fe24f9b570799b03e8018177b71f1b7a112b0541"
+    },
+    {
+        "index": 14,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-20",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.002783,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 228.98,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "190ae3a306240a2588653253fe24f9b570799b03e8018177b71f1b7a112b0541",
+        "hash": "4cfadad45f5c614d0077120e70897a36aadf9d1fce41d59e772d73ba1f8e575c"
+    },
+    {
+        "index": 15,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-21",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.003181,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 232.73,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "4cfadad45f5c614d0077120e70897a36aadf9d1fce41d59e772d73ba1f8e575c",
+        "hash": "ae3abeb8c4dfcfc8dc0d571a0ba6cbc2a60e9309b778aa7fd824387733e0570a"
+    },
+    {
+        "index": 16,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-22",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.00402,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 240.59,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "ae3abeb8c4dfcfc8dc0d571a0ba6cbc2a60e9309b778aa7fd824387733e0570a",
+        "hash": "f97d2896df3f1518b99a48c49d8cb1a0745c79d524400c3420e690d75f9900c3"
+    },
+    {
+        "index": 17,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-23",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.003062,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 238.14,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "f97d2896df3f1518b99a48c49d8cb1a0745c79d524400c3420e690d75f9900c3",
+        "hash": "df399f33605926abbbca550f4c993c47da62fad9ceb8c0daf5604674800ed74f"
+    },
+    {
+        "index": 18,
+        "timestamp": "2026-12-05 23:05:51.890783",
+        "data": {
+            "date": "2026-10-26",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.002579,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 238.55,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "df399f33605926abbbca550f4c993c47da62fad9ceb8c0daf5604674800ed74f",
+        "hash": "f40ef18937f1fb86aee06c8fdaa27986f5340843427391a17c0ce03eed0ff29e"
+    },
+    {
+        "index": 19,
+        "timestamp": "2026-12-05 23:05:51.895327",
+        "data": {
+            "date": "2026-10-27",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.001984,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 235.8,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "f40ef18937f1fb86aee06c8fdaa27986f5340843427391a17c0ce03eed0ff29e",
+        "hash": "d9f5dd3700db734e446d9031bacdd401a43db3757728431b4775ced7191e9f4a"
+    },
+    {
+        "index": 20,
+        "timestamp": "2026-12-05 23:05:51.895327",
+        "data": {
+            "date": "2026-10-28",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.001675,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 236.93,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "d9f5dd3700db734e446d9031bacdd401a43db3757728431b4775ced7191e9f4a",
+        "hash": "1ebe6c94519115eaa227975bf15f48ed76f6f75aaed5ccd6f08ed600674719d0"
+    },
+    {
+        "index": 21,
+        "timestamp": "2026-12-05 23:05:51.896453",
+        "data": {
+            "date": "2026-10-29",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.001763,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 234.07,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "1ebe6c94519115eaa227975bf15f48ed76f6f75aaed5ccd6f08ed600674719d0",
+        "hash": "ba2c98bdc8ab47e3b1552aa2f838d827c9a78eb4a34a75ca86d723e122a8a869"
+    },
+    {
+        "index": 22,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-10-30",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.001126,
+            "signal": "SELL",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 235.02,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "ba2c98bdc8ab47e3b1552aa2f838d827c9a78eb4a34a75ca86d723e122a8a869",
+        "hash": "27cd3e009e4fd73f8d2afdab8e54e3b8572c3190c1dcddb9d1ee08c6ace0457f"
+    },
+    {
+        "index": 23,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-11-02",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.00027,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 233.62,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "27cd3e009e4fd73f8d2afdab8e54e3b8572c3190c1dcddb9d1ee08c6ace0457f",
+        "hash": "dc9f64666ada3d2adbea8c3b12980974cf6f6bbd2c8eb909103244434738917b"
+    },
+    {
+        "index": 24,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-11-03",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.000308,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 230.31,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "dc9f64666ada3d2adbea8c3b12980974cf6f6bbd2c8eb909103244434738917b",
+        "hash": "3c6829fee75c3c14d0f99a8f46034b9e12bd70447e5c6d06ab4e3518dc787f63"
+    },
+    {
+        "index": 25,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-11-04",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.000281,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 240.04,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "3c6829fee75c3c14d0f99a8f46034b9e12bd70447e5c6d06ab4e3518dc787f63",
+        "hash": "5fec6f76b7683850db2ed6f8ba985b170f8b315c7edd75495e450d1381f6e9e8"
+    },
+    {
+        "index": 26,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-11-05",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -0.000689,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 243.53,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "5fec6f76b7683850db2ed6f8ba985b170f8b315c7edd75495e450d1381f6e9e8",
+        "hash": "4e9dec015bcafe41fb6af3d41e49b75a3cd4ad4f52b104cff968c19d19e94ff8"
+    },
+    {
+        "index": 27,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-11-06",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": -2.5e-05,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 233.45,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "4e9dec015bcafe41fb6af3d41e49b75a3cd4ad4f52b104cff968c19d19e94ff8",
+        "hash": "476ebb0e25f051f8c9b835289205493fdc4648be2a0aae62a6021d303f7c6786"
+    },
+    {
+        "index": 28,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-11-09",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.000607,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 237.42,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "476ebb0e25f051f8c9b835289205493fdc4648be2a0aae62a6021d303f7c6786",
+        "hash": "afdb98b1fad4235f3b6735119c5d5135f67b84113caa2c18629e9c6152f58d24"
+    },
+    {
+        "index": 29,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-11-10",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.000539,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 233.74,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "afdb98b1fad4235f3b6735119c5d5135f67b84113caa2c18629e9c6152f58d24",
+        "hash": "bd91e54bf932eb8e6c8601ab90479870dfd4fbb752ec09ee87d9e9797b3dd804"
+    },
+    {
+        "index": 30,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-11-11",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.000705,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 234.1,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "bd91e54bf932eb8e6c8601ab90479870dfd4fbb752ec09ee87d9e9797b3dd804",
+        "hash": "e2172ea711c0818ceb26761571acc8bb9c0c56f26365a1bc599cd88d3d549eee"
+    },
+    {
+        "index": 31,
+        "timestamp": "2026-12-05 23:05:51.896999",
+        "data": {
+            "date": "2026-11-12",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.000618,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 234.06,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "e2172ea711c0818ceb26761571acc8bb9c0c56f26365a1bc599cd88d3d549eee",
+        "hash": "2a36ae5687388d841763686f0e1c692bc3be5cbab36dd159eb627e52d7f340a0"
+    },
+    {
+        "index": 32,
+        "timestamp": "2026-12-05 23:05:51.901954",
+        "data": {
+            "date": "2026-11-13",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.000946,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 234.9,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "2a36ae5687388d841763686f0e1c692bc3be5cbab36dd159eb627e52d7f340a0",
+        "hash": "758e53789f8e2da35b9199fe1df871490d0d8231d12ed3adb8acfcbb2b0aa3e2"
+    },
+    {
+        "index": 33,
+        "timestamp": "2026-12-05 23:05:51.901954",
+        "data": {
+            "date": "2026-11-16",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.000996,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "ok",
+            "quantite": 0.0,
+            "prix": 233.83,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 1000000.0,
+            "frais_cumules": 0.0
+        },
+        "previous_hash": "758e53789f8e2da35b9199fe1df871490d0d8231d12ed3adb8acfcbb2b0aa3e2",
+        "hash": "edc3d4e04832ebe5452338d718fab5026289617d90633af6ca37eefe35a79561"
+    },
+    {
+        "index": 34,
+        "timestamp": "2026-12-05 23:05:51.901954",
+        "data": {
+            "date": "2026-11-17",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.001149,
+            "signal": "BUY",
+            "action": "BUY",
+            "motif_risque": "plafond d'exposition",
+            "quantite": 4044.762133,
+            "prix": 222.51,
+            "valeur_avant": 1000000.0,
+            "valeur_apres": 999100.0,
+            "frais_cumules": 900.0
+        },
+        "previous_hash": "edc3d4e04832ebe5452338d718fab5026289617d90633af6ca37eefe35a79561",
+        "hash": "039a5b802d8fcbf822255001adf8942853267c493e90cfcb22b249c790560b53"
+    },
+    {
+        "index": 35,
+        "timestamp": "2026-12-05 23:05:51.903463",
+        "data": {
+            "date": "2026-11-18",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.001998,
+            "signal": "BUY",
+            "action": "BUY",
+            "motif_risque": "plafond d'exposition",
+            "quantite": 18.706565,
+            "prix": 210.76,
+            "valeur_avant": 951574.04,
+            "valeur_apres": 951570.1,
+            "frais_cumules": 903.94
+        },
+        "previous_hash": "039a5b802d8fcbf822255001adf8942853267c493e90cfcb22b249c790560b53",
+        "hash": "628d05f2098e18e563b45385e56c972e48d35a53584a2225e0c6d1bedaa44055"
+    },
+    {
+        "index": 36,
+        "timestamp": "2026-12-05 23:05:51.903463",
+        "data": {
+            "date": "2026-11-19",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.002669,
+            "signal": "BUY",
+            "action": "BUY",
+            "motif_risque": "plafond d'exposition",
+            "quantite": 15.038347,
+            "prix": 203.23,
+            "valeur_avant": 920972.19,
+            "valeur_apres": 920969.13,
+            "frais_cumules": 907.0
+        },
+        "previous_hash": "628d05f2098e18e563b45385e56c972e48d35a53584a2225e0c6d1bedaa44055",
+        "hash": "98389270a293dfbe4b086890539d4341fc6e77946e29c29a2bcb1c783ec9fc9f"
+    },
+    {
+        "index": 37,
+        "timestamp": "2026-12-05 23:05:51.903463",
+        "data": {
+            "date": "2026-11-20",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.002908,
+            "signal": "BUY",
+            "action": "SELL",
+            "motif_risque": "stop-loss",
+            "quantite": 4078.507044,
+            "prix": 198.93,
+            "valeur_avant": 903431.54,
+            "valeur_apres": 902620.2,
+            "frais_cumules": 1718.34
+        },
+        "previous_hash": "98389270a293dfbe4b086890539d4341fc6e77946e29c29a2bcb1c783ec9fc9f",
+        "hash": "fe8465fec2183779d0288a1a3873be6963709bae402c7b2e3517f5795d343df5"
+    },
+    {
+        "index": 38,
+        "timestamp": "2026-12-05 23:05:51.903463",
+        "data": {
+            "date": "2026-11-23",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.002881,
+            "signal": "BUY",
+            "action": "HOLD",
+            "motif_risque": "pause après alerte de risque",
+            "quantite": 0.0,
+            "prix": 203.4,
+            "valeur_avant": 902620.2,
+            "valeur_apres": 902620.2,
+            "frais_cumules": 1718.34
+        },
+        "previous_hash": "fe8465fec2183779d0288a1a3873be6963709bae402c7b2e3517f5795d343df5",
+        "hash": "48e4d7dc3432048e8cfed2d3daa6230ca6ab9bf19bd4f2daec4ba673c1297234"
+    },
+    {
+        "index": 39,
+        "timestamp": "2026-12-05 23:05:51.905945",
+        "data": {
+            "date": "2026-11-24",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.000832,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "pause après alerte de risque",
+            "quantite": 0.0,
+            "prix": 208.75,
+            "valeur_avant": 902620.2,
+            "valeur_apres": 902620.2,
+            "frais_cumules": 1718.34
+        },
+        "previous_hash": "48e4d7dc3432048e8cfed2d3daa6230ca6ab9bf19bd4f2daec4ba673c1297234",
+        "hash": "f1cb3699c4aaf686dd3e529e30416db58eee34cb5294a2478f0c34b310cad50c"
+    },
+    {
+        "index": 40,
+        "timestamp": "2026-12-05 23:05:51.905945",
+        "data": {
+            "date": "2026-11-25",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.000678,
+            "signal": "HOLD",
+            "action": "HOLD",
+            "motif_risque": "pause après alerte de risque",
+            "quantite": 0.0,
+            "prix": 209.37,
+            "valeur_avant": 902620.2,
+            "valeur_apres": 902620.2,
+            "frais_cumules": 1718.34
+        },
+        "previous_hash": "f1cb3699c4aaf686dd3e529e30416db58eee34cb5294a2478f0c34b310cad50c",
+        "hash": "7633563d0cc3e25057d052800bf0723b02c8d8a15f8cff2e3709cd233b62bbb8"
+    },
+    {
+        "index": 41,
+        "timestamp": "2026-12-05 23:05:51.905945",
+        "data": {
+            "date": "2026-11-27",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.001075,
+            "signal": "BUY",
+            "action": "HOLD",
+            "motif_risque": "pause après alerte de risque",
+            "quantite": 0.0,
+            "prix": 213.65,
+            "valeur_avant": 902620.2,
+            "valeur_apres": 902620.2,
+            "frais_cumules": 1718.34
+        },
+        "previous_hash": "7633563d0cc3e25057d052800bf0723b02c8d8a15f8cff2e3709cd233b62bbb8",
+        "hash": "9a8e6318f0505d131fcf89a0193d765f115660c4deaeaf532ddaa425c6c64018"
+    },
+    {
+        "index": 42,
+        "timestamp": "2026-12-05 23:05:51.907293",
+        "data": {
+            "date": "2026-11-30",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.001531,
+            "signal": "BUY",
+            "action": "HOLD",
+            "motif_risque": "pause après alerte de risque",
+            "quantite": 0.0,
+            "prix": 207.14,
+            "valeur_avant": 902620.2,
+            "valeur_apres": 902620.2,
+            "frais_cumules": 1718.34
+        },
+        "previous_hash": "9a8e6318f0505d131fcf89a0193d765f115660c4deaeaf532ddaa425c6c64018",
+        "hash": "415b0aabe9b32962614f38ba372e3ded7b9a067d56e9002712fb8dac611d4479"
+    },
+    {
+        "index": 43,
+        "timestamp": "2026-12-05 23:05:51.907293",
+        "data": {
+            "date": "2026-12-01",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.001582,
+            "signal": "BUY",
+            "action": "BUY",
+            "motif_risque": "plafond d'exposition",
+            "quantite": 3952.311998,
+            "prix": 205.54,
+            "valeur_avant": 902620.2,
+            "valeur_apres": 901807.84,
+            "frais_cumules": 2530.69
+        },
+        "previous_hash": "415b0aabe9b32962614f38ba372e3ded7b9a067d56e9002712fb8dac611d4479",
+        "hash": "e868d6f3f65cf110c015c25532d88eb7ff8def50f6f12f99505a45b581ae57ae"
+    },
+    {
+        "index": 44,
+        "timestamp": "2026-12-05 23:05:51.907293",
+        "data": {
+            "date": "2026-12-02",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.00121,
+            "signal": "BUY",
+            "action": "HOLD",
+            "motif_risque": "plafond d'exposition",
+            "quantite": 0.0,
+            "prix": 205.44,
+            "valeur_avant": 901412.65,
+            "valeur_apres": 901412.65,
+            "frais_cumules": 2530.69
+        },
+        "previous_hash": "e868d6f3f65cf110c015c25532d88eb7ff8def50f6f12f99505a45b581ae57ae",
+        "hash": "8774363e8cbdeae2691397d52cccfb60821837d1361f1f2db16a4807db5e9663"
+    },
+    {
+        "index": 45,
+        "timestamp": "2026-12-05 23:05:51.907293",
+        "data": {
+            "date": "2026-12-03",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.00127,
+            "signal": "BUY",
+            "action": "BUY",
+            "motif_risque": "plafond d'exposition",
+            "quantite": 2.912702,
+            "prix": 202.2,
+            "valeur_avant": 888607.14,
+            "valeur_apres": 888606.55,
+            "frais_cumules": 2531.28
+        },
+        "previous_hash": "8774363e8cbdeae2691397d52cccfb60821837d1361f1f2db16a4807db5e9663",
+        "hash": "7c587d1ddf7eb234df3327fc37a6140fbc8386f13ba44d948192503a6c03e21a"
+    },
+    {
+        "index": 46,
+        "timestamp": "2026-12-05 23:05:51.907293",
+        "data": {
+            "date": "2026-12-04",
+            "agent_id": "Agent4-Execution-LIVE",
+            "prevision": 0.001244,
+            "signal": "BUY",
+            "action": "HOLD",
+            "motif_risque": "plafond d'exposition",
+            "quantite": 0.0,
+            "prix": 204.46,
+            "valeur_avant": 897545.39,
+            "valeur_apres": 897545.39,
+            "frais_cumules": 2531.28
+        },
+        "previous_hash": "7c587d1ddf7eb234df3327fc37a6140fbc8386f13ba44d948192503a6c03e21a",
+        "hash": "f81f6394fefd7be4305abf08a2b727dbe7bae52c454627ebef4f469253af8e11"
+    }
+]

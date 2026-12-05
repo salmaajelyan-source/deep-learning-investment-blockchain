@@ -4,7 +4,7 @@ import streamlit as st
 from blockchain_core import Blockchain
 
 RACINE = Path(__file__).parent
-RESULTATS = RACINE
+RESULTATS = RACINE / "results"
 
 st.set_page_config(page_title="SAP Intelligent Investment", layout="wide")
 st.title("SAP Intelligent Investment")
@@ -29,7 +29,7 @@ if "motif_risque" not in registre.columns:
     st.stop()
 
 onglets = st.tabs(["Vue d'ensemble", "Prévisions", "Décisions et transactions",
-                   "Blockchain", "Méthode et limites"])
+                   "Blockchain", "Méthode et limites", "Suivi quotidien"])
 
 # ---------------------------------------------------------------- Vue d'ensemble
 with onglets[0]:
@@ -139,3 +139,40 @@ exécutées au cours de clôture, fractions d'action autorisées, Sharpe annuali
 référence « rendement = 0 » ; le système d'agents ne bat pas Buy and Hold sur cette période.
 La perte maximale de 20 % est une limite de déclenchement, pas un plafond absolu du drawdown.
 """)
+
+
+# ---------------------------------------------------------------- Suivi quotidien
+with onglets[5]:
+    st.subheader("Suivi quotidien (exécution sur données récentes)")
+    chemin_live = RACINE / "live" / "blockchain_live.json"
+    if not chemin_live.exists():
+        st.info("Aucun suivi quotidien disponible : le fichier live/blockchain_live.json est absent.")
+    else:
+        bl = Blockchain.load_from_file(str(chemin_live))
+        reg_live = pd.DataFrame([{"bloc": b.index, **b.data, "hash": b.hash} for b in bl.chain[1:]])
+        reg_live["date"] = pd.to_datetime(reg_live["date"])
+        capital_live = 1_000_000.0
+        valeur_fin = float(reg_live["valeur_apres"].iloc[-1])
+
+        q1, q2, q3, q4 = st.columns(4)
+        q1.metric("Jours de décision", len(reg_live))
+        q2.metric("Dernière date", str(reg_live["date"].iloc[-1].date()))
+        q3.metric("Valeur du portefeuille", f"{valeur_fin:,.2f} $")
+        q4.metric("Variation depuis le début", f"{100 * (valeur_fin / capital_live - 1):.2f} %")
+
+        st.line_chart(reg_live.set_index("date")["valeur_apres"])
+        st.caption("Capital initial : 1 000 000 $ virtuels au 1er octobre 2026. Les cours récents proviennent "
+                   "de Yahoo Finance ; les modèles LSTM ne sont pas réentraînés. Ce suivi illustre le "
+                   "fonctionnement quotidien du système et ne constitue pas une évaluation de la performance.")
+
+        if st.button("Vérifier l'intégrité du registre quotidien"):
+            if bl.is_valid():
+                st.success("Chaîne valide : aucune modification détectée.")
+            else:
+                st.error("Chaîne INVALIDE : des données ont été modifiées.")
+
+        colonnes_live = ["bloc", "date", "signal", "action", "motif_risque", "prevision", "quantite",
+                         "prix", "valeur_avant", "valeur_apres", "frais_cumules"]
+        st.dataframe(reg_live[colonnes_live])
+        st.write("Hash du dernier bloc :")
+        st.code(bl.chain[-1].hash)
